@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Project Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Techmiya Projects Student Project Registration</h1>
+
+    <form id="erpForm">
+      <!-- Top Section -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label>Batch No.</label>
+          <input type="text" name="batchNo" required>
+        </div>
+
+        <div class="form-group">
+          <label>College Name</label>
+          <input type="text" name="collegeName" required>
+        </div>
+      </div>
+
+      <!-- Student Information -->
+      <h3>Student Information</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Phone Number</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><input type="text" name="student1Name"></td>
+            <td><input type="email" name="student1Email"></td>
+            <td><input type="tel" name="student1Phone"></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><input type="text" name="student2Name"></td>
+            <td><input type="email" name="student2Email"></td>
+            <td><input type="tel" name="student2Phone"></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><input type="text" name="student3Name"></td>
+            <td><input type="email" name="student3Email"></td>
+            <td><input type="tel" name="student3Phone"></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><input type="text" name="student4Name"></td>
+            <td><input type="email" name="student4Email"></td>
+            <td><input type="tel" name="student4Phone"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Project & Amount Section -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>Project Title</label>
+          <input type="text" name="projectTitle">
+        </div>
+
+        <div class="form-group">
+          <label>Amount Paid</label>
+          <input type="number" name="amountPaid" step="0.01">
+        </div>
+      </div>
+
+      <button type="submit">Submit</button>
+      <p id="message"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
